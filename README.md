@@ -47,6 +47,7 @@
 
 - [Prefect](https://github.com/PrefectHQ/prefect) - Workflow orchestration tool for building, scheduling, and monitoring data and ML pipelines.
 - [Temporal](https://github.com/temporalio/temporal) - Durable execution platform for running reliable distributed workflows and long-running agent tasks.
+- [ProPR](https://github.com/integry/propr) - Schedules parallel coding-agent runs in separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform for tracing, evaluating, and debugging agent runs. Self-hostable.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability platform with request logging, caching, and rate limiting.
 - [agent-probe](https://github.com/arcane-bear/agent-probe) - Lightweight CI/CD health-check workflow for AI agent repos.
