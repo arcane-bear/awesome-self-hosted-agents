@@ -55,6 +55,7 @@
 ## Cost and Budget Tools
 
 - [agent-cost-cli](https://github.com/arcane-bear/agent-cost-cli) - CLI tool for estimating LLM API costs across providers.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 - [LiteLLM](https://github.com/BerriAI/litelllm) - Proxy server that provides a unified interface to 100+ LLMs with spend tracking and budget controls.
 - [OpenRouter](https://github.com/OpenRouterTeam/openrouter-runner) - Self-hostable model runner with cost comparison across providers.
 
