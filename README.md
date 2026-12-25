@@ -66,6 +66,7 @@
 - [Portainer](https://github.com/portainer/portainer) - Lightweight container management UI for Docker, Swarm, Kubernetes, and Nomad environments.
 - [Kamal](https://github.com/basecamp/kamal) - Deploy web apps anywhere with zero downtime using Docker and simple YAML configuration.
 - [Docker Compose](https://docs.docker.com/compose/) - Define and run multi-container agent stacks with a single YAML file. The standard for local-first deployment.
+- [HighClaws](https://github.com/highclaws-com/highclaws-core) - Open-source cloud sandboxes for Hermes agents on Proxmox, with web console, shared browser, automatic backups, and billing.
 
 ## Learning Resources
 
